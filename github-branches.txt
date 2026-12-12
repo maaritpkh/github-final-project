@@ -1,0 +1,4 @@
+theia@theia-mhynnine26:/home/project/mcino-Introduction-to-Git-and-GitHub$ git branch -vv
+* bug-fix-revert c98d5a3 [origin/bug-fix-revert] Revert "footer is updated readme.md"
+  bug-fix-typo   28908af [origin/bug-fix-typo] footer is updated readme.md
+  main           28908af [origin/main: ahead 1] footer is updated readme.md
